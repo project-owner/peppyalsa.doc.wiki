@@ -13,3 +13,5 @@ The usage of a named pipe makes plugin agnostic to programming language. Program
 get data from named pipe and use it.
 
 The usage of the **meter** ALSA plugin (ameter, pivumeter, peppyalsa) makes the solution independent from the signal format as it coverts input signal into the fixed format 44.1kHz, 16 bit. That simplifies the logic which handles the signal.
+
+[<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/History) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Installation)
