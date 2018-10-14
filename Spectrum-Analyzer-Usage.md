@@ -14,7 +14,7 @@ The following image shows the data flow between different components involved in
 [[https://github.com/project-owner/peppyalsa.doc/blob/master/images/spectrum.png|alt=spectrum]]
 </p>
 
-Additional program can be written in any language and output spectrum signal to the available hardware interface (e.g. Serial, I2C etc.). That can allow to create hardware Spectrum Analyzer which could looks like this:
+Additional program can be written in any language and output spectrum signal to the available hardware interface (e.g. Serial, I2C etc.). That can allow to create hardware Spectrum Analyzer similar to this:
 
 <p align="center">
 [[https://github.com/project-owner/peppyalsa.doc/blob/master/images/sa-example.png|alt=sa-example]]
