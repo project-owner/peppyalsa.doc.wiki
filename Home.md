@@ -2,4 +2,8 @@
 
 Another functionality provided by **peppyalsa** is a **Spectrum Analyzer**. The plugin sends amplitude signal for each frequency band to a specified named pipe. Any application can read that data from the other end of the named pipe and either display it in GUI or in some hardware device.
 
+<p align="center">
+[[https://github.com/project-owner/peppyalsa.doc/blob/master/images/peppyalsa.png|alt=peppyalsa]]
+</p>
+
 [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Why-new-ALSA-plugin%3F)
