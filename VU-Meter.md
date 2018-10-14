@@ -18,4 +18,6 @@ pcm_scope.peppyalsa {
 [[https://github.com/project-owner/peppyalsa.doc/blob/master/images/show.png|alt=show]]
 </p>
 
+The VU Meter will be visible only when there is a reader available on the other end of the named pipe.
+
 [<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Spectrum-Analyzer)
