@@ -1,4 +1,4 @@
-The easiest way to use the plugin is to deploy binary and configuration files fetched from GitHub. First, clone this repository on your computer:
+The easiest way to use the plugin is to deploy binary and configuration files fetched from GitHub. First, clone the plugin repository on your computer:
 ```
 git clone https://github.com/project-owner/peppyalsa.git
 ```
