@@ -47,4 +47,6 @@ The meaning of each configuration parameter will be described in the correspondi
 * [VU Meter](https://github.com/project-owner/peppyalsa.doc/wiki/VU-Meter) - explains the meaning of the VU Meter configuration.
 * [Spectrum Analyzer](https://github.com/project-owner/peppyalsa.doc/wiki/Spectrum-Analyzer) - explains the meaning of the Spectrum Analyzer configuration
 
+The plugin can be configured to use only VU Meter functionality, only Spectrum Analyzer functionality or both.
+
 [<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Expert) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/VU-Meter)
