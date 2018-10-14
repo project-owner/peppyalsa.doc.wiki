@@ -9,3 +9,6 @@
 * [Configuration](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration)
     * [VU Meter](https://github.com/project-owner/peppyalsa.doc/wiki/VU-Meter)
     * [Spectrum Analyzer](https://github.com/project-owner/peppyalsa.doc/wiki/Spectrum-Analyzer)
+# [Plugin Usage](https://github.com/project-owner/peppyalsa.doc/wiki/Plugin-Usage)
+    * [VU Meter](https://github.com/project-owner/peppyalsa.doc/wiki/VU-Meter-Usage)
+    * [Spectrum Analyzer](https://github.com/project-owner/peppyalsa.doc/wiki/Spectrum-Analyzer-Usage)
