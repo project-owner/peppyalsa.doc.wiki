@@ -31,6 +31,4 @@ While searching for the solutions of the issues another custom ALSA plugin was f
 
 **pivumeter** plugin is reusing code the **ameter** code but instead of showing Volume level in UI they send it to the Pimoroni devices via I2C interface. This is almost exactly what was needed for **PeppyMeter**. Therefore **pivumeter** plugin was taken as a base for **peppyalsa** plugin. The I2C output was replaced by the code which sends signal to a named pipe. Also **Spectrum Analyzer** functionality was borrowed from the **pivumeter** plugin. As a result **peppyalsa** plugin sends volume data to one named pipe and spectrum data to the other.
 
-https://github.com/project-owner/peppyalsa.doc/wiki/Why-new-ALSA-plugin%3F
-
 [<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Why-new-ALSA-plugin%3F) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Plugins-Comparison)
