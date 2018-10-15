@@ -1,4 +1,4 @@
-The main driving force for this plugin was [PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki) - the UI application which shows volume level in a form of traditional VU Meter. For a long time this application was relying on **file** ALSA plugin which can send PCM signal either to a file or named pipe. The **file** plugin sends PCM data to the named pipe, **PeppyMeter** reads that data from another end of the pipe and displays current audio volume level in UI.
+The main driving force for this plugin was [PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki) - the UI application which shows volume level in a form of traditional VU Meter. For a long time this application was relying on the **file** ALSA plugin which can send PCM signal either to a file or named pipe. The **file** plugin was sending PCM data to the named pipe and **PeppyMeter** was reading that data from another end of the pipe and it was displaying the current audio volume level in UI.
 
 Here is the example of ALSA configuration (.asoundrc) for the 'file' plugin:
 ```
