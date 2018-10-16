@@ -6,7 +6,7 @@ Let's assume that the cloning command was executed in folder **/home/pi**. The c
 
 Copy plugin library **/home/pi/peppyalsa/libs/libpeppyalsa.so** to the folder **/usr/local/lib**:
 ```
-cp /home/pi/peppyalsa/libs/libpeppyalsa.so /usr/local/lib/
+sudo cp /home/pi/peppyalsa/libs/libpeppyalsa.so /usr/local/lib/
 ```
 Copy the default ALSA configuration file **asound.conf** to the **/etc** folder:
 ```
