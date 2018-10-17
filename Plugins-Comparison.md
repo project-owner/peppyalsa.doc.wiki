@@ -2,7 +2,7 @@ The following table compares different ALSA plugins which can be used for VU Met
 
 |            | file | ameter     | pivumeter     | peppyalsa    |
 |:-----------|:---------------|:-------------|:------------|:---------|
-| **output** | named pipe   | SDL UI | I2C     | named pipe |
+| **output** | named pipe (PCM data)   | SDL UI | I2C     | named pipe (Volume data) |
 | **mode**   | blocking| N/A| N/A| non-blocking |
 | **output format** | same as input | fixed | fixed | fixed |
 
