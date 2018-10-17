@@ -2,6 +2,6 @@
 
 Unfortunately the **file** plugin has some limitations- it opens a named pipe in a blocking mode. That means that if there is no reader running on the other end of the named pipe then audio player which is using **file** plugin will be blocked. It will not output any sound.
 
-Also **file** plugin outputs signal in the same format in which it is receiving it. This plugin feature makes the application reading data from a named pipe more complicated. It should be aware of the signal format.
+Also **file** plugin outputs signal in the same format in which it is receiving it. This plugin feature makes the application reading data from a named pipe more complicated as it should be aware of the signal format.
 
 [<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/History)
