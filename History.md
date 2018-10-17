@@ -1,6 +1,6 @@
 The main driving force for this plugin was [PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki) - the UI application which shows volume level in a form of traditional VU Meter. For a long time this application was relying on the **file** ALSA plugin which can send PCM signal either to a file or named pipe. The **file** plugin was sending PCM data to the named pipe and **PeppyMeter** was reading that data from another end of the pipe and it was displaying the current audio volume level in UI.
 
-Here is the example of ALSA configuration (.asoundrc) for the 'file' plugin:
+Here is the example of ALSA configuration (.asoundrc) for the **file** plugin:
 ```
 pcm.!default {
     type file
@@ -29,6 +29,6 @@ While searching for the solutions of the issues another custom ALSA plugin was f
 * [pHAT BEAT](https://shop.pimoroni.com/products/phat-beat)
 * [Spectrum Analyzer Scroll pHAT](https://learn.pimoroni.com/tutorial/sandyj/scroll-phat-spectrum-analyser)
 
-**pivumeter** plugin is reusing code the **ameter** code but instead of showing Volume level in UI they send it to the Pimoroni devices via I2C interface. This is almost exactly what was needed for **PeppyMeter**. Therefore **pivumeter** plugin was taken as a base for **peppyalsa** plugin. The I2C output was replaced by the code which sends signal to a named pipe. Also **Spectrum Analyzer** functionality was borrowed from the **pivumeter** plugin. As a result **peppyalsa** plugin sends volume data to one named pipe and spectrum data to the other.
+**pivumeter** plugin is reusing the **ameter** code but instead of showing Volume level in UI they send it to the Pimoroni devices via I2C interface. This is almost exactly what was needed for **PeppyMeter**. Therefore **pivumeter** plugin was taken as a base for **peppyalsa** plugin. The I2C output was replaced by the code which sends signal to a named pipe. Also **Spectrum Analyzer** functionality was borrowed from the **pivumeter** plugin. As a result **peppyalsa** plugin sends volume data to one named pipe and spectrum data to the other.
 
 [<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Why-new-ALSA-plugin%3F) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Plugins-Comparison)
