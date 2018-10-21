@@ -4,8 +4,6 @@
 * [History](https://github.com/project-owner/peppyalsa.doc/wiki/History)
 * [Plugins Comparison](https://github.com/project-owner/peppyalsa.doc/wiki/Plugins-Comparison)
 * [Installation](https://github.com/project-owner/peppyalsa.doc/wiki/Installation)
-    * [Express](https://github.com/project-owner/peppyalsa.doc/wiki/Express)
-    * [Expert](https://github.com/project-owner/peppyalsa.doc/wiki/Expert)
 * [Configuration](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration)
     * [VU Meter](https://github.com/project-owner/peppyalsa.doc/wiki/VU-Meter)
     * [Spectrum Analyzer](https://github.com/project-owner/peppyalsa.doc/wiki/Spectrum-Analyzer)
