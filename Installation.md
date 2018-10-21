@@ -1,5 +1,24 @@
-There are two ways to install **peppyalsa** plugin:
-* [**Express**](https://github.com/project-owner/peppyalsa.doc/wiki/Express) - deploy plugin binary file using **github**
-* [**Expert**](https://github.com/project-owner/peppyalsa.doc/wiki/Expert) - build binary plugin library from the source files. The deployment of the binary file and ALSA configuration file will be done during the build process.
+First, clone the plugin repository (e.g. from /home/pi folder):
+```
+git clone https://github.com/project-owner/peppyalsa.git
+cd peppyalsa
+```
+Install dependencies:
+```
+sudo apt-get install build-essential autoconf automake libtool libasound2-dev libfftw3-dev
+```
+Run the following commands to generate the Makefile:
+```
+aclocal && libtoolize
+autoconf && automake --add-missing
+```
+Compile the source files (ignore the warnings if any):
+```
+./configure && make
+```
+To install the library **libpeppyalsa.so** in **/usr/local/lib** and ALSA config file in **/etc** run command:
+```
+sudo make install
+```
 
-[<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Plugins-Comparison) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Express)
+[<<Previous](https://github.com/project-owner/peppyalsa.doc/wiki/Plugins-Comparison) | [Next>>](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration)
