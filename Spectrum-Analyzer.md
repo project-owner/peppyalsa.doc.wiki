@@ -8,7 +8,7 @@ pcm_scope.peppyalsa {
 }
 ```
 * **type** - this parameter defines the name of the ALSA plugin. This is required parameter and it should always be **peppyalsa**
-* **spectrum** - this is optional parameter which can be used to define the named pipe name. If this parameter was not defined then the plugin will use the default name **/home/pi/myfifosa**. If the named pipe with such name doesn't exist then the plugin will create one. If VU Meter and Spectrum Analyzer are used together then the names of the named pipes should be different.
+* **spectrum** - this is optional parameter which can be used to define the name of the named pipe. If this parameter was not defined then the plugin will use the default name **/home/pi/myfifosa**. If the named pipe with such name doesn't exist then the plugin will create one. If VU Meter and Spectrum Analyzer are used together then the names of the named pipes should be different.
 * **spectrum_max** - this parameter defines the maximum value of the amplitude signal for each frequency band.
 * **spectrum_size** - this parameter defines the number of frequency bands in Spectrum Analyzer. 
 
